@@ -1,0 +1,337 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+}
+header {
+    background: #1a237e;
+    color: #fff;
+    padding: 0.5rem 0;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.logo {
+    font-size: 1.7rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+.nav-links a:hover {
+    color: #ffb300;
+}
+.hero {
+    background: linear-gradient(90deg, #3949ab 60%, #ffb300 100%);
+    color: #fff;
+    padding: 3rem 1rem 2rem 1rem;
+    text-align: center;
+}
+.hero .social-links a {
+    font-size: 2.3rem;
+    color: #fff;
+    background: #3949ab;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0.5rem;
+    box-shadow: 0 2px 8px #2222;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+.hero .social-links a:hover {
+    background: #ffb300;
+    color: #3949ab;
+    transform: scale(1.18);
+}
+.hero .social-links {
+    display: flex;
+    justify-content: center;
+    margin: 1.5rem 0 1.5rem 0;
+    gap: 1.2rem;
+}
+.section {
+    max-width: 900px;
+    margin: 2rem auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(60,60,100,0.08);
+    padding: 2rem 1.5rem;
+}
+.recursos-lista {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.recurso {
+    background: #e3e6fd;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+.cursos-lista {
+    list-style: none;
+    padding: 0;
+}
+.cursos-lista li {
+    margin-bottom: 0.7rem;
+}
+.cursos-lista a {
+    color: #1a237e;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+.cursos-lista a:hover {
+    color: #ffb300;
+}
+form#contacto-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 400px;
+    margin: 0 auto;
+}
+form#contacto-form input,
+form#contacto-form textarea {
+    padding: 0.7rem;
+    border: 1px solid #bdbdbd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+form#contacto-form button {
+    background: #1a237e;
+    color: #fff;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+form#contacto-form button:hover {
+    background: #3949ab;
+}
+footer {
+    background: #1a237e;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+    font-size: 0.95rem;
+}
+/* Botón principal */
+.btn-principal {
+    display: inline-block;
+    background: #ffb300;
+    color: #1a237e;
+    padding: 1rem 2rem;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 1.5rem;
+    transition: background 0.2s;
+}
+.btn-principal:hover {
+    background: #ffa000;
+}
+
+/* Login/Register mejorado */
+.login-container {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+#login-form, #register-form {
+    background: #fff;
+    border: 2px solid #3949ab;
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(60,60,100,0.13);
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    min-width: 270px;
+    max-width: 350px;
+    align-items: center;
+    transition: box-shadow 0.2s;
+}
+#login-form:hover, #register-form:hover {
+    box-shadow: 0 8px 32px rgba(60,60,100,0.18);
+}
+#login-form input, #register-form input {
+    padding: 0.9rem;
+    border: 1.5px solid #bdbdbd;
+    border-radius: 7px;
+    font-size: 1.08rem;
+    width: 100%;
+    background: #f4f6fb;
+    margin-bottom: 0.5rem;
+}
+#login-form button, #register-form button {
+    background: linear-gradient(90deg, #3949ab 60%, #ffb300 100%);
+    color: #fff;
+    border: none;
+    padding: 0.9rem 2rem;
+    border-radius: 7px;
+    font-size: 1.08rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    box-shadow: 0 2px 8px rgba(60,60,100,0.10);
+    transition: background 0.2s, color 0.2s;
+}
+#login-form button:hover, #register-form button:hover {
+    background: linear-gradient(90deg, #ffb300 60%, #3949ab 100%);
+    color: #1a237e;
+}
+.login-msg, .register-msg {
+    color: #d32f2f;
+    font-size: 1.05rem;
+    min-height: 1.2em;
+    text-align: center;
+}
+.exam-card {
+    background: #f4f6fb;
+    border: 1px solid #bdbdbd;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(60,60,100,0.06);
+    max-width: 400px;
+}
+.exam-card h3 {
+    margin-top: 0;
+}
+.exam-card button {
+    background: #ffb300;
+    color: #1a237e;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background 0.2s;
+}
+.exam-card button:hover {
+    background: #ffa000;
+}
+.exams-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+.timer {
+    font-size: 1.1rem;
+    color: #d32f2f;
+    margin-bottom: 1rem;
+}
+#exam-section form label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+#exam-section button {
+    background: #1a237e;
+    color: #fff;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background 0.2s;
+}
+#exam-section button:hover {
+    background: #3949ab;
+}
+#result-section button, #result-section .btn-principal {
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+}
+#result-section ol {
+    margin-top: 1.5rem;
+    padding-left: 1.5rem;
+}
+#result-section li {
+    margin-bottom: 1rem;
+}
+.code-option {
+    font-family: 'Fira Mono', 'Consolas', 'Menlo', 'Monaco', monospace;
+    background: #f4f6fb;
+    color: #3949ab;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 1.08em;
+    display: inline-block;
+    vertical-align: middle;
+    margin: 2px 0;
+    box-shadow: 0 1px 4px #2221;
+}
+
+/* Font Awesome */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css');
+.social-links {
+    margin: 1rem 0;
+    text-align: center;
+}
+.social-links a {
+    color: #ffb300;
+    font-size: 1.7rem;
+    margin: 0 0.5rem;
+    transition: color 0.2s, transform 0.2s;
+    display: inline-block;
+}
+.social-links a:hover {
+    color: #3949ab;
+    transform: scale(1.2);
+}
+
+/* Iconos sociales personalizados portada */
+.custom-social {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 1.8rem 0 1.2rem 0;
+}
+.custom-social a img {
+    width: 52px;
+    height: 52px;
+    border-radius: 18px;
+    border: 2.5px solid #ffb300;
+    background: #fff;
+    box-shadow: 0 4px 18px #2222;
+    transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s;
+    object-fit: cover;
+    padding: 6px;
+    display: block;
+}
+.custom-social a:hover img {
+    transform: scale(1.13) rotate(-6deg);
+    box-shadow: 0 8px 28px #3949ab55;
+    border-color: #3949ab;
+    background: #f4f6fb;
+}
